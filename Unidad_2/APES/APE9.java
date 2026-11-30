@@ -66,8 +66,6 @@ public class APE9 {
                     esteOeste = "O";
                 }
             }
-
-            System.out.println("Coordenada en X: "+x+"                 Coordenada en Y: "+y);
             System.out.printf("Su coordenada geográfica es: %.2f; %s %.2f° %s\n", r, norteSur, angulo, esteOeste);
         }
         sc.close();
